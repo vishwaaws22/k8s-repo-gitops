@@ -4,5 +4,7 @@ replicas:
   api: 2
   web: 1
 image:
-  tag: "1.2.0"
+  repository: vishwacloudlab/swiftpay-api
+  tag: "1.3.0-9accb490"
+  digest: "sha256:f59304f0dd1c92c8e17a3d9047c2b13b0218a22665b79f8b1de70c7b7c70d47e"
 settlementUrl: "https://settlement.staging.swiftpay.example/api"
