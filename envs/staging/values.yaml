@@ -1,0 +1,8 @@
+bankName: "SwiftPay Bank — Staging"
+host: staging.swiftpay.lab
+replicas:
+  api: 2
+  web: 1
+image:
+  tag: "1.2.0"
+settlementUrl: "https://settlement.staging.swiftpay.example/api"

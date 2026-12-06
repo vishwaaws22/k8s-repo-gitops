@@ -1,0 +1,6 @@
+apiVersion: v2
+name: swiftpay
+description: SwiftPay bill payments - API, web page, Redis, front door and network policies
+type: application
+version: 0.3.0
+appVersion: "1.1.0"

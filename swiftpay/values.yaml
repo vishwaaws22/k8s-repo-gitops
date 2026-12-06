@@ -1,0 +1,10 @@
+bankName: "SwiftPay Bank — Pune Branch"
+host: swiftpay.lab
+image:
+  repository: vishwacloudlab/swiftpay-api
+  digest: ""
+  tag: "1.1.0"
+replicas:
+  api: 3
+  web: 2
+settlementUrl: ""
